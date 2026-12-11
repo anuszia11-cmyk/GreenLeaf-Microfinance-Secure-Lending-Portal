@@ -254,3 +254,7 @@ Name: ______________________  Signature: ______________________  Date: _________
 ## 11. Licence and credits
 
 Educational project completed during the Ezitech cyber security internship, based on industry case study CS-501. All data is fictional.
+
+live link:
+
+	https://manaszia.pythonanywhere.com
